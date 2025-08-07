@@ -1,0 +1,15 @@
+Car Model: Honda Pilot
+Total Price: $47000
+Down Payment: $15510
+Monthly Installment: $954.242 for 33 months
+---------------------------
+Car Model: Honda Pilot
+Total Price: $49490
+Down Payment: $24745
+Monthly Installment: $8248.33 for 3 months
+---------------------------
+Car Model: Toyota Camry
+Total Price: $24000
+Down Payment: $2400
+Monthly Installment: $10800 for 2 months
+---------------------------

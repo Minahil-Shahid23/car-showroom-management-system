@@ -1,0 +1,17 @@
+Customer: Minahil
+Rating: 3/5
+Comments: Why I choose this degree?????
+---------------------------
+Please add coporative staff.
+Customer: Minahil
+Rating: 3/5
+Comments: nice 
+---------------------------
+Customer: Minahil
+Rating: 3/5
+Comments: Good experience
+---------------------------
+Customer: Tayyaba
+Rating: 3/5
+Comments: Good experience
+---------------------------

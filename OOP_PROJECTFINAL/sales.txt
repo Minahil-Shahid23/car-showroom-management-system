@@ -1,0 +1,84 @@
+Name of the customer: 
+Car Purchased: Honda Pilot
+Cost Price: $40000.00
+Sale Price: $47000.00
+Delivery Date: 10 days from today
+---------------------------
+Name of the customer: 
+Car Purchased: Honda Pilot
+Cost Price: $40000.00
+Sale Price: $47000.00
+Delivery Date: 10 days from today
+---------------------------
+Name of the customer: 
+Car Purchased: Honda Pilot
+Cost Price: $40000.00
+Sale Price: $47000.00
+Delivery Date: 10 days from today
+---------------------------
+Name of the customer: 
+Car Purchased: Honda Pilot
+Cost Price: $40000.00
+Sale Price: $47000.00
+Delivery Date: 10 days from today
+---------------------------
+Name of the customer: 
+Car Purchased: Honda Pilot
+Cost Price: $40000.00
+Sale Price: $47000.00
+Delivery Date: 10 days from today
+---------------------------
+Name of the customer: 
+Car Purchased: Honda Pilot
+Cost Price: $40000.00
+Sale Price: $47000.00
+Delivery Date: 10 days from today
+---------------------------
+Date & Time of Purchase: Mon Jan  6 15:56:22 2025
+Car Purchased: Toyota Camry
+Price: $24650.00
+Buyer Name: Minahil
+Address: samanabad
+Phone: 0333333333
+Email: minu@gmail.com
+Credit Card: 2222222
+Driver's License: 22222222
+Delivery Date: 10 days from Mon Jan  6 15:56:22 2025
+
+---------------------------
+Date & Time of Purchase: Mon Jan  6 15:59:14 2025
+Car Purchased: Honda Pilot
+Price: $47000.00
+Buyer Name: dddd
+Address: dddd
+Phone: ddd
+Email: dddd
+Credit Card: dddd
+Driver's License: dddd
+Delivery Date: 10 days from Mon Jan  6 15:59:14 2025
+
+---------------------------
+Date & Time of Purchase: Mon Jan  6 16:10:36 2025
+Car Purchased: Honda Pilot
+Price: $47000.00
+Buyer Name: Abubakar		
+Address: Model Town
+Phone: 313131323
+Email: bcsf22m006@gmail.com
+Credit Card: 12213-23132312
+Driver's License: 3232332332321
+Delivery Date: 10 days from Mon Jan  6 16:10:36 2025
+
+---------------------------
+Date & Time of Purchase: Thu Jul  3 12:32:47 2025
+Car Purchased: Toyota Camry
+Price: $24000.00
+Buyer Name: Minahil shahid
+Address: samanabd
+Phone: 0301234
+Email: minahil@gmail.com
+Credit Card: 3978348739
+Driver's License: dheuye89
+Delivery Date: 10 days from Thu Jul  3 12:32:47 2025
+
+---------------------------
